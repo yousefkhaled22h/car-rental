@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELOCCO - Luxury Car Rental</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+        /* Swiper Customization */
+        .swiper {
+            width: 100%;
+            height: 100vh;
+            /* Full viewport height */
+        }
+
+        .swiper-slide {
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Gradient Overlay for Text Readability */
+        .swiper-slide::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.7));
+            z-index: 1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .swiper-pagination-bullet {
+            background: var(--text-light) !important;
+            opacity: 0.5;
+        }
+
+        .swiper-pagination-bullet-active {
+            background: var(--gold-color) !important;
+            opacity: 1;
+        }
+
+        .swiper-button-next,
+        .swiper-button-prev {
+            color: var(--gold-color) !important;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo"><i class="fas fa-crown"></i> VELOCCO</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="cars.html">Our Fleet</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Swiper Hero Section -->
+    <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&q=80');">
+                <!-- Brighter Car Image -->
+                <div class="container hero-content" data-aos="fade-up" data-aos-duration="1200"
+                    style="text-align: center;">
+                    <h1 style="text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">Command The Road</h1>
+                    <p style="text-shadow: 1px 1px 2px rgba(0,0,0,0.8); margin-left: auto; margin-right: auto;">
+                        Experience the pinnacle of automotive engineering.</p>
+                    <a href="cars.html" class="btn">Explore Fleet</a>
+                </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="swiper-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&q=80');">
+                <div class="container hero-content" style="text-align: center;">
+                    <h1 style="text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">Unmatched Luxury</h1>
+                    <p style="text-shadow: 1px 1px 2px rgba(0,0,0,0.8); margin-left: auto; margin-right: auto;">Drive
+                        the world's most exclusive supercars.</p>
+                    <a href="signup.html" class="btn">Join The Club</a>
+                </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="swiper-slide"
+                style="background-image: url('https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80');">
+                <div class="container hero-content" style="text-align: center;">
+                    <h1 style="text-shadow: 2px 2px 4px rgba(0,0,0,0.8);">Pure Performance</h1>
+                    <p style="text-shadow: 1px 1px 2px rgba(0,0,0,0.8); margin-left: auto; margin-right: auto;">Feel the
+                        adrenaline of true power.</p>
+                    <a href="cars.html" class="btn">Rent Now</a>
+                </div>
+            </div>
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+    </div>
+
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-right">
+                <div class="section-number">01</div>
+                <h2 class="section-title">Featured Supercars</h2>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: center;" data-aos="fade-up">
+                <div style="flex: 1; min-width: 300px;">
+                    <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&q=80"
+                        alt="Car Detail" style="border-radius: 5px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                </div>
+                <div style="flex: 1; min-width: 300px;">
+                    <p style="color: #b0b0b0; margin-bottom: 20px; font-size: 1.1rem;">
+                        Our collection features the latest models from the world's most prestigious manufacturers.
+                        Whether you crave the speed of a Ferrari or the luxury of a Bentley, VELOCCO delivers an
+                        unmatched experience.
+                    </p>
+                    <a href="about.html" class="btn"
+                        style="background: transparent; border: 1px solid var(--gold-color); color: var(--gold-color);">Read
+                        Our Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 02: Choose Your Car -->
+    <section class="section-padding" style="background: var(--dark-surface-2);">
+        <div class="container">
+            <div class="section-header" data-aos="fade-left">
+                <div class="section-number">02</div>
+                <h2 class="section-title">The Collection</h2>
+            </div>
+            <div class="featured-cars-grid car-grid" data-aos="fade-up" data-aos-delay="200">
+                <!-- Cars injected via JS -->
+            </div>
+            <div style="text-align: center; margin-top: 60px;">
+                <a href="cars.html" class="btn">View All Cars</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-columns"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-bottom: 40px;">
+                <div>
+                    <div class="logo" style="margin-bottom: 20px;"><i class="fas fa-crown"></i> VELOCCO</div>
+                    <p style="color: #999;">Redefining luxury car rental. Speed, elegance, and exclusivity in every
+                        mile.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--text-light); margin-bottom: 20px;">Quick Links</h4>
+                    <ul style="color: #999;">
+                        <li><a href="about.html" style="display: block; margin-bottom: 10px;">> About Us</a></li>
+                        <li><a href="cars.html" style="display: block; margin-bottom: 10px;">> Our Fleet</a></li>
+                        <li><a href="contact.html" style="display: block; margin-bottom: 10px;">> Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: var(--text-light); margin-bottom: 20px;">Contact</h4>
+                    <ul style="color: #999;">
+                        <li style="margin-bottom: 10px;"><i class="fas fa-map-marker-alt"
+                                style="color: var(--gold-color); margin-right: 10px;"></i> 123 Luxury Lane, Beverly
+                            Hills, CA</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-phone"
+                                style="color: var(--gold-color); margin-right: 10px;"></i> +1 (555) 123-4567</li>
+                        <li style="margin-bottom: 10px;"><i class="fas fa-envelope"
+                                style="color: var(--gold-color); margin-right: 10px;"></i> concierge@velocco.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px; text-align: center; color: #666;">
+                <p>&copy; 2026 VELOCCO Luxury Rentals. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        AOS.init();
+
+        // Initialize Swiper
+        var swiper = new Swiper(".mySwiper", {
+            spaceBetween: 0,
+            centeredSlides: true,
+            effect: "fade", /* Smooth fade effect */
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
